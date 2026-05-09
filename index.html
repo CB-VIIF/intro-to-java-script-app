@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var choice=prompt("welcome to area calculator\n1.area of rectangle \n2.area of square\n3. area of circle\n4. area of triangle")
+        if(choice=="1"){
+            var length=prompt("enter length")
+            var breath=prompt("enter the breath")
+            var result=Number(length)*Number(breath)
+            alert("area of the rectangle is "+result)
+        }
+        if (choice == "2") {
+                var side = prompt("enter side")
+                var result = Number(side) * Number(side)
+                alert("area of the square is " + result)
+            }
+            if (choice == "3") {
+                    var radius = prompt("enter radius")
+                    var result = Number(radius) * Number(radius)*3.14
+                    alert("area of the circle is " + result)
+                }
+                if (choice == "4") {
+                        var base = prompt("enter base")
+                        var height = prompt("enter the height ")
+                        var result = Number(base) * Number(height)*1/2
+                        alert("area of the triangle is " + result)
+                    }
+
+    </script>
+</body>
+</html>
